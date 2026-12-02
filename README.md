@@ -1452,6 +1452,7 @@
 - [supercrawler](https://github.com/brendonboshell/supercrawler) - 定义自定义处理程序以解析内容。 遵守 robots.txt，速率限制和并发限制。 ![](https://img.shields.io/github/stars/brendonboshell/supercrawler.svg?style=social&label=Star)
 - [Squidwarc](https://github.com/n0tan3rd/squidwarc) - 高保真度，用户可编写脚本的归档爬虫程序，使用带头或不带头的 Chrome 或 Chromium。 ![](https://img.shields.io/github/stars/n0tan3rd/squidwarc.svg?style=social&label=Star)
 - [js-crawler](https://github.com/antivanov/js-crawler) - 适用于 Node.JS 的 Web 爬虫，同时支持 HTTP 和 HTTPS。 ![](https://img.shields.io/github/stars/antivanov/js-crawler.svg?style=social&label=Star)
+- [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) - MIT 开源的 Google Trends CLI 与 MCP 抓取工具（`pytrends` 现代替代），用 59 个 Google Ads 锚词将 0–100 相对曲线校准为真实日搜索量。
 
 ### AST
 
